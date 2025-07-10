@@ -1,0 +1,111 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8fafc"/>
+  
+  <!-- Title -->
+  <text x="400" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2d3748">
+    Tally XML Parser - Simple Flow
+  </text>
+  
+  <!-- Input XML File -->
+  <rect x="50" y="70" width="120" height="60" rx="10" fill="#fef5e7" stroke="#ed8936" stroke-width="2"/>
+  <text x="110" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#2d3748">📄 XML File</text>
+  <text x="110" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">InventoryMaster.xml</text>
+  
+  <!-- Arrow 1 -->
+  <path d="M 170 100 L 220 100" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Parser Class -->
+  <rect x="230" y="70" width="140" height="60" rx="10" fill="#e6fffa" stroke="#38b2ac" stroke-width="2"/>
+  <text x="300" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#2d3748">🏰 TallyXMLParser</text>
+  <text x="300" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">Initialize & Setup</text>
+  
+  <!-- Arrow 2 -->
+  <path d="M 300 130 L 300 170" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Parse Process -->
+  <rect x="230" y="180" width="140" height="80" rx="10" fill="#edf2f7" stroke="#667eea" stroke-width="2"/>
+  <text x="300" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2d3748">🔍 Parse XML</text>
+  <text x="300" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">Find TALLYMESSAGE</text>
+  <text x="300" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">Extract data</text>
+  <text x="300" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">Categorize by type</text>
+  
+  <!-- Arrow 3 -->
+  <path d="M 300 260 L 300 300" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Data Categories -->
+  <rect x="100" y="320" width="100" height="50" rx="8" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+  <text x="150" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#2d3748">📦 STOCKITEM</text>
+  <text x="150" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2d3748">Products</text>
+  
+  <rect x="220" y="320" width="100" height="50" rx="8" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+  <text x="270" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#2d3748">🏪 STOCKGROUP</text>
+  <text x="270" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2d3748">Categories</text>
+  
+  <rect x="340" y="320" width="100" height="50" rx="8" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+  <text x="390" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#2d3748">📏 UNIT</text>
+  <text x="390" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2d3748">Measures</text>
+  
+  <rect x="460" y="320" width="100" height="50" rx="8" fill="#f0fff4" stroke="#48bb78" stroke-width="2"/>
+  <text x="510" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#2d3748">👥 LEDGER</text>
+  <text x="510" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2d3748">Accounts</text>
+  
+  <!-- Arrows to categories -->
+  <path d="M 250 300 L 150 320" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 270 300 L 270 320" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 300 300 L 390 320" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M 350 300 L 510 320" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrow down from categories -->
+  <path d="M 300 370 L 300 410" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- CSV Export -->
+  <rect x="230" y="420" width="140" height="60" rx="10" fill="#fef5e7" stroke="#ed8936" stroke-width="2"/>
+  <text x="300" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2d3748">💾 Export CSV</text>
+  <text x="300" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">Individual files</text>
+  <text x="300" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">Combined file</text>
+  
+  <!-- Arrow to outputs -->
+  <path d="M 300 480 L 300 520" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Output Files -->
+  <rect x="150" y="530" width="120" height="40" rx="8" fill="#e6fffa" stroke="#38b2ac" stroke-width="2"/>
+  <text x="210" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">📄 tally_stockitem.csv</text>
+  <text x="210" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2d3748">+ other type files</text>
+  
+  <rect x="330" y="530" width="120" height="40" rx="8" fill="#e6fffa" stroke="#38b2ac" stroke-width="2"/>
+  <text x="390" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">📄 tally_all_data.csv</text>
+  <text x="390" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#2d3748">Combined file</text>
+  
+  <!-- Stats Box -->
+  <rect x="580" y="180" width="180" height="120" rx="10" fill="#f7fafc" stroke="#a0aec0" stroke-width="2"/>
+  <text x="670" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2d3748">📊 Statistics</text>
+  <text x="590" y="220" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• Total lines processed</text>
+  <text x="590" y="235" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• Messages found</text>
+  <text x="590" y="250" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• Successfully parsed</text>
+  <text x="590" y="265" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• Parsing errors</text>
+  <text x="590" y="280" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• Record types found</text>
+  
+  <!-- Key Features Box -->
+  <rect x="580" y="320" width="180" height="100" rx="10" fill="#fef5e7" stroke="#ed8936" stroke-width="2"/>
+  <text x="670" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2d3748">🔧 Key Features</text>
+  <text x="590" y="360" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• Recursive XML parsing</text>
+  <text x="590" y="375" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• Field name cleaning</text>
+  <text x="590" y="390" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• List handling</text>
+  <text x="590" y="405" font-family="Arial, sans-serif" font-size="10" fill="#2d3748">• Error handling</text>
+  
+  <!-- Arrow from parser to stats -->
+  <path d="M 370 220 L 580 220" stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrowhead)" stroke-dasharray="5,5"/>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4a5568"/>
+    </marker>
+  </defs>
+  
+  <!-- Main flow indicator -->
+  <text x="50" y="580" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#667eea">
+    🎯 Main Flow: XML → Parse → Categorize → Export CSV
+  </text>
+</svg>
