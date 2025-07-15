@@ -326,7 +326,7 @@ class TallyXMLParser:
 
 def main():
     """Main function to run the parser"""
-    xml_file = "InventoryMaster.xml"
+    xml_file = "EITSMaster.xml"
     
     if not os.path.exists(xml_file):
         print(f"Error: XML file '{xml_file}' not found!")
